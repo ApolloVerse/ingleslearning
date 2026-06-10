@@ -6,3 +6,6 @@ android/capacitor-cordova-android-plugins/build/
 *.iml
 .DS_Store
 Thumbs.db
+.vercel/
+
+.vercel
